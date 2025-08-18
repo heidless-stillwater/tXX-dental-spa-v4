@@ -3,54 +3,6 @@
 @tailwind utilities;
 
 @layer base {
-  :root,
-  [class="Default"] {
-    --background: 140 56% 96%;
-    --foreground: 240 10% 3.9%;
-    --card: 140 56% 96%;
-    --card-foreground: 240 10% 3.9%;
-    --popover: 140 56% 96%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 141 44% 73%;
-    --primary-foreground: 141 44% 15%;
-    --secondary: 240 4.8% 95.9%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 206 44% 71%;
-    --accent-foreground: 206 44% 15%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 141 30% 80%;
-    --input: 141 30% 85%;
-    --ring: 141 44% 73%;
-    --radius: 0.5rem;
-  }
-
-  [class="Default-dark"] {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 141 44% 73%;
-    --primary-foreground: 141 44% 15%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 206 44% 71%;
-    --accent-foreground: 206 44% 15%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 141 44% 73%;
-  }
-}
-
-@layer base {
   * {
     @apply border-border;
   }
@@ -63,48 +15,50 @@
 }
 
 /* DaisyUI Themes */
-[class="forest"] { --primary: 158 97% 33%; --primary-foreground: 0 0% 100%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
-[class="forest-dark"] { --primary: 158 97% 33%; --primary-foreground: 0 0% 100%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="cyberpunk"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 40 28% 93%; --foreground: 215 28% 17%; }
-[class="cyberpunk-dark"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="cupcake"] { --primary: 342 88% 66%; --secondary: 200 93% 63%; --accent: 169 75% 58%; --background: 345 61% 96%; --foreground: 215 28% 17%; }
-[class="cupcake-dark"] { --primary: 342 88% 66%; --secondary: 200 93% 63%; --accent: 169 75% 58%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="bumblebee"] { --primary: 43 98% 52%; --secondary: 259 94% 67%; --accent: 159 81% 60%; --background: 43 45% 95%; --foreground: 215 28% 17%; }
-[class="bumblebee-dark"] { --primary: 43 98% 52%; --secondary: 259 94% 67%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="emerald"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
-[class="emerald-dark"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="corporate"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 220 20% 98%; --foreground: 215 28% 17%; }
-[class="corporate-dark"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="synthwave-dark"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="retro"] { --primary: 201 94% 68%; --secondary: 342 91% 65%; --accent: 43 97% 62%; --background: 44 38% 94%; --foreground: 215 28% 17%; }
-[class="retro-dark"] { --primary: 201 94% 68%; --secondary: 342 91% 65%; --accent: 43 97% 62%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="valentine"] { --primary: 333 95% 61%; --secondary: 219 98% 67%; --accent: 160 95% 61%; --background: 334 50% 95%; --foreground: 215 28% 17%; }
-[class="valentine-dark"] { --primary: 333 95% 61%; --secondary: 219 98% 67%; --accent: 160 95% 61%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="halloween-dark"] { --primary: 33 99% 51%; --secondary: 158 95% 51%; --accent: 259 94% 67%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="garden"] { --primary: 142 88% 35%; --secondary: 158 97% 33%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
-[class="garden-dark"] { --primary: 142 88% 35%; --secondary: 158 97% 33%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="aqua-dark"] { --primary: 186 96% 77%; --secondary: 201 94% 68%; --accent: 259 93% 69%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="lofi"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="lofi-dark"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="pastel"] { --primary: 284 92% 74%; --secondary: 188 95% 69%; --accent: 342 91% 65%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="pastel-dark"] { --primary: 284 92% 74%; --secondary: 188 95% 69%; --accent: 342 91% 65%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="fantasy"] { --primary: 259 94% 67%; --secondary: 175 91% 51%; --accent: 333 97% 59%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="fantasy-dark"] { --primary: 259 94% 67%; --secondary: 175 91% 51%; --accent: 333 97% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="wireframe"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="wireframe-dark"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="black-dark"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 0 0% 0%; --foreground: 0 0% 100%; }
-[class="luxury-dark"] { --primary: 43 98% 52%; --secondary: 215 28% 17%; --accent: 43 45% 95%; --background: 223 23% 7%; --foreground: 210 17% 98%; }
-[class="dracula-dark"] { --primary: 319 86% 64%; --secondary: 183 96% 78%; --accent: 135 89% 72%; --background: 231 15% 18%; --foreground: 0 0% 95%; }
-[class="cmyk"] { --primary: 182 94% 61%; --secondary: 318 96% 64%; --accent: 53 96% 64%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="cmyk-dark"] { --primary: 182 94% 61%; --secondary: 318 96% 64%; --accent: 53 96% 64%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="autumn"] { --primary: 24 97% 56%; --secondary: 15 97% 56%; --accent: 159 81% 60%; --background: 34 27% 93%; --foreground: 215 28% 17%; }
-[class="autumn-dark"] { --primary: 24 97% 56%; --secondary: 15 97% 56%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="business-dark"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="acid"] { --primary: 158 95% 51%; --secondary: 33 99% 51%; --accent: 259 94% 67%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="acid-dark"] { --primary: 158 95% 51%; --secondary: 33 99% 51%; --accent: 259 94% 67%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="lemonade"] { --primary: 95 94% 61%; --secondary: 201 94% 68%; --accent: 342 91% 65%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="lemonade-dark"] { --primary: 95 94% 61%; --secondary: 201 94% 68%; --accent: 342 91% 65%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="night-dark"] { --primary: 188 95% 69%; --secondary: 284 92% 74%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
-[class="coffee-dark"] { --primary: 32 75% 59%; --secondary: 23 68% 40%; --accent: 333 97% 59%; --background: 24 23% 12%; --foreground: 25 35% 85%; }
-[class="winter"] { --primary: 201 94% 68%; --secondary: 188 95% 69%; --accent: 159 81% 60%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
-[class="winter-dark"] { --primary: 201 94% 68%; --secondary: 188 95% 69%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="forest"] { --primary: 158 97% 33%; --primary-foreground: 0 0% 100%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
+[data-theme="forest-dark"] { --primary: 158 97% 33%; --primary-foreground: 0 0% 100%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="cyberpunk"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 40 28% 93%; --foreground: 215 28% 17%; }
+[data-theme="cyberpunk-dark"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="cupcake"] { --primary: 342 88% 66%; --secondary: 200 93% 63%; --accent: 169 75% 58%; --background: 345 61% 96%; --foreground: 215 28% 17%; }
+[data-theme="cupcake-dark"] { --primary: 342 88% 66%; --secondary: 200 93% 63%; --accent: 169 75% 58%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="bumblebee"] { --primary: 43 98% 52%; --secondary: 259 94% 67%; --accent: 159 81% 60%; --background: 43 45% 95%; --foreground: 215 28% 17%; }
+[data-theme="bumblebee-dark"] { --primary: 43 98% 52%; --secondary: 259 94% 67%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="emerald"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
+[data-theme="emerald-dark"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="corporate"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 220 20% 98%; --foreground: 215 28% 17%; }
+[data-theme="corporate-dark"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="synthwave-dark"] { --primary: 259 93% 69%; --secondary: 175 91% 51%; --accent: 37 98% 57%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="retro"] { --primary: 201 94% 68%; --secondary: 342 91% 65%; --accent: 43 97% 62%; --background: 44 38% 94%; --foreground: 215 28% 17%; }
+[data-theme="retro-dark"] { --primary: 201 94% 68%; --secondary: 342 91% 65%; --accent: 43 97% 62%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="valentine"] { --primary: 333 95% 61%; --secondary: 219 98% 67%; --accent: 160 95% 61%; --background: 334 50% 95%; --foreground: 215 28% 17%; }
+[data-theme="valentine-dark"] { --primary: 333 95% 61%; --secondary: 219 98% 67%; --accent: 160 95% 61%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="halloween-dark"] { --primary: 33 99% 51%; --secondary: 158 95% 51%; --accent: 259 94% 67%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="garden"] { --primary: 142 88% 35%; --secondary: 158 97% 33%; --accent: 112 73% 45%; --background: 142 27% 95%; --foreground: 215 28% 17%; }
+[data-theme="garden-dark"] { --primary: 142 88% 35%; --secondary: 158 97% 33%; --accent: 112 73% 45%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="aqua-dark"] { --primary: 186 96% 77%; --secondary: 201 94% 68%; --accent: 259 93% 69%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="lofi"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="lofi-dark"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="pastel"] { --primary: 284 92% 74%; --secondary: 188 95% 69%; --accent: 342 91% 65%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="pastel-dark"] { --primary: 284 92% 74%; --secondary: 188 95% 69%; --accent: 342 91% 65%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="fantasy"] { --primary: 259 94% 67%; --secondary: 175 91% 51%; --accent: 333 97% 59%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="fantasy-dark"] { --primary: 259 94% 67%; --secondary: 175 91% 51%; --accent: 333 97% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="wireframe"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="wireframe-dark"] { --primary: 215 28% 17%; --secondary: 223 23% 22%; --accent: 158 97% 33%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="black-dark"] { --primary: 158 97% 33%; --secondary: 142 88% 35%; --accent: 112 73% 45%; --background: 0 0% 0%; --foreground: 0 0% 100%; }
+[data-theme="luxury-dark"] { --primary: 43 98% 52%; --secondary: 215 28% 17%; --accent: 43 45% 95%; --background: 223 23% 7%; --foreground: 210 17% 98%; }
+[data-theme="dracula-dark"] { --primary: 319 86% 64%; --secondary: 183 96% 78%; --accent: 135 89% 72%; --background: 231 15% 18%; --foreground: 0 0% 95%; }
+[data-theme="cmyk"] { --primary: 182 94% 61%; --secondary: 318 96% 64%; --accent: 53 96% 64%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="cmyk-dark"] { --primary: 182 94% 61%; --secondary: 318 96% 64%; --accent: 53 96% 64%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="autumn"] { --primary: 24 97% 56%; --secondary: 15 97% 56%; --accent: 159 81% 60%; --background: 34 27% 93%; --foreground: 215 28% 17%; }
+[data-theme="autumn-dark"] { --primary: 24 97% 56%; --secondary: 15 97% 56%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="business-dark"] { --primary: 218 97% 61%; --secondary: 333 97% 59%; --accent: 158 87% 59%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="acid"] { --primary: 158 95% 51%; --secondary: 33 99% 51%; --accent: 259 94% 67%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="acid-dark"] { --primary: 158 95% 51%; --secondary: 33 99% 51%; --accent: 259 94% 67%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="lemonade"] { --primary: 95 94% 61%; --secondary: 201 94% 68%; --accent: 342 91% 65%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="lemonade-dark"] { --primary: 95 94% 61%; --secondary: 201 94% 68%; --accent: 342 91% 65%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="night-dark"] { --primary: 188 95% 69%; --secondary: 284 92% 74%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+[data-theme="coffee-dark"] { --primary: 32 75% 59%; --secondary: 23 68% 40%; --accent: 333 97% 59%; --background: 24 23% 12%; --foreground: 25 35% 85%; }
+[data-theme="winter"] { --primary: 201 94% 68%; --secondary: 188 95% 69%; --accent: 159 81% 60%; --background: 0 0% 100%; --foreground: 215 28% 17%; }
+[data-theme="winter-dark"] { --primary: 201 94% 68%; --secondary: 188 95% 69%; --accent: 159 81% 60%; --background: 223 47% 11%; --foreground: 210 17% 98%; }
+
+    
