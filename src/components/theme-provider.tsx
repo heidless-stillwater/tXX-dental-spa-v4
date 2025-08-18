@@ -3,7 +3,25 @@
 import * as React from 'react';
 import { ThemeProvider as NextThemesProvider } from 'next-themes';
 import type { ThemeProviderProps } from 'next-themes/dist/types';
+import { themes } from '@/lib/themes';
 
 export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
-  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;
+  const allThemes = themes.flatMap(t => {
+    const baseThemes = [];
+    if (t.light) baseThemes.push(t.name);
+    if (t.dark) baseThemes.push(`${t.name}-dark`);
+    return baseThemes;
+  });
+
+  return (
+    <NextThemesProvider
+      attribute="class"
+      defaultTheme="Default"
+      enableSystem={false}
+      themes={allThemes}
+      {...props}
+    >
+      {children}
+    </NextThemesProvider>
+  );
 }
