@@ -6,6 +6,7 @@ import Logo from '@/components/logo';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 const navLinks = [
   { name: 'About', href: '#about' },
@@ -55,6 +56,7 @@ export default function Header() {
           <Button asChild size="lg" className="text-lg">
             <Link href="#contact">Start Here</Link>
           </Button>
+          <ThemeToggle />
         </div>
 
         <div className="lg:hidden">
@@ -94,6 +96,9 @@ export default function Header() {
                   <Button asChild size="lg" className="w-full text-xl" onClick={() => setIsMobileMenuOpen(false)}>
                     <Link href="#contact">Start Here</Link>
                   </Button>
+                  <div className="mx-auto">
+                    <ThemeToggle />
+                  </div>
                 </div>
               </div>
             </SheetContent>
