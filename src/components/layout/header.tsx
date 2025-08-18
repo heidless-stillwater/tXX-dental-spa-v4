@@ -4,7 +4,13 @@ import Link from 'next/link';
 import { Phone, Menu, X } from 'lucide-react';
 import Logo from '@/components/logo';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
 import { ThemeToggle } from '@/components/theme-toggle';
 
@@ -68,20 +74,23 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-full bg-background">
+               <SheetHeader className="p-6 pb-0">
+                  <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+                  <div className="flex items-center justify-between">
+                     <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
+                        <Logo className="h-[25px] w-[25px] text-primary" />
+                        <span className="font-headline text-2xl font-bold text-primary-foreground">Dentistry Hub</span>
+                      </Link>
+                    <SheetTrigger asChild>
+                      <Button variant="ghost" size="icon">
+                        <X className="h-6 w-6" />
+                        <span className="sr-only">Close menu</span>
+                      </Button>
+                    </SheetTrigger>
+                  </div>
+              </SheetHeader>
               <div className="flex h-full flex-col p-6">
-                <div className="mb-8 flex items-center justify-between">
-                   <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                      <Logo className="h-[25px] w-[25px] text-primary" />
-                      <span className="font-headline text-2xl font-bold text-primary-foreground">Dentistry Hub</span>
-                    </Link>
-                  <SheetTrigger asChild>
-                    <Button variant="ghost" size="icon">
-                      <X className="h-6 w-6" />
-                      <span className="sr-only">Close menu</span>
-                    </Button>
-                  </SheetTrigger>
-                </div>
-                <nav className="flex flex-col gap-6">
+                <nav className="mt-8 flex flex-col gap-6">
                   {navLinks.map((link) => (
                     <Link key={link.name} href={link.href} className="text-2xl font-medium text-primary-foreground/80 transition-colors hover:text-primary-foreground" onClick={() => setIsMobileMenuOpen(false)}>
                       {link.name}
