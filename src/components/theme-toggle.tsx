@@ -1,3 +1,4 @@
+
 'use client';
 
 import * as React from 'react';
@@ -21,26 +22,27 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 
 export function ThemeToggle() {
   const { theme, setTheme, resolvedTheme } = useTheme();
-  const [isDarkMode, setIsDarkMode] = React.useState(resolvedTheme === 'dark');
+  
+  // This derives the current theme name by removing the "-dark" suffix if it exists.
+  const currentThemeName = theme?.replace(/-dark$/, '') || 'Default';
 
-  React.useEffect(() => {
-    setIsDarkMode(resolvedTheme === 'dark');
-  }, [resolvedTheme]);
+  // This determines if the resolved theme (the one actually active) is a dark theme.
+  const isDarkMode = resolvedTheme?.endsWith('-dark');
 
-  const handleThemeChange = (themeName: string) => {
-    const newTheme = isDarkMode ? `${themeName}-dark` : themeName;
-    setTheme(newTheme);
+  const handleThemeChange = (newThemeName: string) => {
+    // When a new theme is selected, apply its dark or light version based on the current mode.
+    const themeToSet = isDarkMode ? `${newThemeName}-dark` : newThemeName;
+    setTheme(themeToSet);
   };
   
-  const handleModeToggle = (checked: boolean) => {
-    const currentThemeName = theme?.replace('-dark', '') || 'Default';
-    setTheme(checked ? `${currentThemeName}-dark` : currentThemeName);
-    setIsDarkMode(checked);
+  const handleModeToggle = (isDark: boolean) => {
+    // When the switch is toggled, append or remove "-dark" from the current base theme name.
+    const themeToSet = isDark ? `${currentThemeName}-dark` : currentThemeName;
+    setTheme(themeToSet);
   };
 
-  const currentThemeName = theme?.replace('-dark', '') || 'Default';
-
   const daisyUIThemes = themes.filter(t => t.category === 'daisyui');
+  const primaryThemes = themes.filter(t => t.category === 'primary');
 
   return (
     <DropdownMenu>
@@ -75,6 +77,34 @@ export function ThemeToggle() {
                 <div className="w-4 h-4 rounded-full bg-primary mr-2" />
                 Default
               </DropdownMenuItem>
+               <DropdownMenuSub>
+                <DropdownMenuSubTrigger>Primary</DropdownMenuSubTrigger>
+                <DropdownMenuPortal>
+                  <DropdownMenuSubContent className="p-0">
+                    <ScrollArea className="h-96 w-48 rounded-md">
+                      <div className="p-2">
+                      {primaryThemes.map((daisyTheme) => {
+                        const colors = isDarkMode && daisyTheme.dark ? daisyTheme.dark : daisyTheme.light;
+                        return (
+                          <DropdownMenuItem
+                            key={daisyTheme.name}
+                            onClick={() => handleThemeChange(daisyTheme.name)}
+                          >
+                            <div
+                              className="w-4 h-4 rounded-full mr-2"
+                              style={{
+                                backgroundColor: `hsl(${colors?.['--primary']})`,
+                              }}
+                            />
+                            {daisyTheme.name.split('_').pop()}
+                          </DropdownMenuItem>
+                        );
+                      })}
+                      </div>
+                    </ScrollArea>
+                  </DropdownMenuSubContent>
+                </DropdownMenuPortal>
+              </DropdownMenuSub>
                <DropdownMenuSub>
                 <DropdownMenuSubTrigger>DaisyUI</DropdownMenuSubTrigger>
                 <DropdownMenuPortal>
