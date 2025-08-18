@@ -74,10 +74,9 @@ export function ThemeToggle() {
           <DropdownMenuPortal>
             <DropdownMenuSubContent>
               <DropdownMenuItem onClick={() => handleThemeChange('Default')}>
-                <div className="w-4 h-4 rounded-full bg-primary mr-2" />
                 Default
               </DropdownMenuItem>
-               <DropdownMenuSub>
+              <DropdownMenuSub>
                 <DropdownMenuSubTrigger>Primary</DropdownMenuSubTrigger>
                 <DropdownMenuPortal>
                   <DropdownMenuSubContent className="p-0">
@@ -105,7 +104,7 @@ export function ThemeToggle() {
                   </DropdownMenuSubContent>
                 </DropdownMenuPortal>
               </DropdownMenuSub>
-               <DropdownMenuSub>
+              <DropdownMenuSub>
                 <DropdownMenuSubTrigger>DaisyUI</DropdownMenuSubTrigger>
                 <DropdownMenuPortal>
                   <DropdownMenuSubContent className="p-0">
